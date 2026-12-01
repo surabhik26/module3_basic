@@ -1,0 +1,34 @@
+LECTURE- 30-11-2026:::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::;
+GIT=> VERSION CONTROL SYSTEM (VCS)=> runs in local SYSTEM
+git is a software which tracks file changes happening and commits in our code over time
+branching, collabration, saving snapshot, 
+
+GITHUB=> can help to access the local project=> platform to hosting the local git repos
+review changes, collabration, accessible over internet
+
+git version=> get -v // git version
+git help=> git --help // git
+list of files=> ls
+list of hidden files=> list -Hidden
+folders=> ls -Directory
+change direc/to go that direc=> cd .directory_name
+to go current direc=> cd .
+to go parent direc=> cd ..
+cd .\Acciojob
+make directory=> mkdir direc_name
+make new file=> New-Item filename
+delete empty direc=> rmdir folder_name
+
+GIT COMMANDS............................
+git init=> intialized GIT
+git status=> shows tracked changes, unstaged, staged files with red(unstaged) ,green(staged) colors
+git add .\ filname/direcname\=> to staged file/folder
+git rm --cached filename=> staged file to unstaged
+
+
+three stages to commit changes=>
+unstaged- working direc - Git can detect that the file is new or modified, but you haven't selected it for the next commit.
+staged- staged changes - git add filename - I want to include this change in my next commit.
+commit- Now Git saves a snapshot of the staged changes in the repository history.
+
+
