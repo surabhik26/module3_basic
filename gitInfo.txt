@@ -39,3 +39,8 @@ git commit
 
 .gitignore file=> to keep names of files/info that are sensitive and should not be hosted on GITHUB
 
+git remote add origin .........
+git branch => gives name of branch
+git branch -M branch_new_name=> to change the name of branch
+git push -u origin branch_new_name
+
