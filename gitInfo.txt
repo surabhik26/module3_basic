@@ -31,5 +31,11 @@ three stages to commit changes=>
 unstaged- working direc - Git can detect that the file is new or modified, but you haven't selected it for the next commit.
 staged- staged changes - git add filename - I want to include this change in my next commit.
 commit- Now Git saves a snapshot of the staged changes in the repository history.
+git commit -m "message"
 
+git add filename (to make staged)
+git status (to see if ustaged and stegd files)
+git commit
+
+.gitignore file=> to keep names of files/info that are sensitive and should not be hosted on GITHUB
 
