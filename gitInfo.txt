@@ -23,7 +23,8 @@ GIT COMMANDS............................
 git init=> intialized GIT
 git status=> shows tracked changes, unstaged, staged files with red(unstaged) ,green(staged) colors
 git add .\ filname/direcname\=> to staged file/folder
-git rm --cached filename=> staged file to unstaged
+git rm --cached filename / -r=> staged file to unstaged if not committed yet 
+but if committed atlesat once then => git restore --staged .filename
 
 
 three stages to commit changes=>
