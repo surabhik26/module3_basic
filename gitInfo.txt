@@ -43,4 +43,9 @@ git remote add origin .........
 git branch => gives name of branch
 git branch -M branch_new_name=> to change the name of branch
 git push -u origin branch_new_name
+git pull=> pull changes from github to local
+git log=> shows all history of commits with author and date time=> q to exit the command
+git fetch=>
+fetch and pull difrence=> 
 
+merge conflict
